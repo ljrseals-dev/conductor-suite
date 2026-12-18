@@ -1,0 +1,13 @@
+[Unit]
+Description=Conductor Runtime Appliance
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/opt/conductor/bin/conductor-runtime /opt/conductor/games/default.conductor
+Restart=on-failure
+User=conductor
+Environment=CONDUCTOR_DETERMINISTIC=1
+
+[Install]
+WantedBy=multi-user.target

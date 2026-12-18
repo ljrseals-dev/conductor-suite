@@ -1,0 +1,26 @@
+{
+  "name": "stub_platformer",
+  "viewport": "320x240",
+  "fps": 60,
+  "conductor_version": 1,
+  "config": {
+    "viewport": [
+      320,
+      240
+    ],
+    "fps": 60
+  },
+  "entities": [
+    {
+      "id": "player",
+      "tag": "player"
+    }
+  ],
+  "level": {
+    "tile_size": 16
+  },
+  "rules": {
+    "win_condition": "reach_flag",
+    "lose_condition": "player.hp <= 0"
+  }
+}
