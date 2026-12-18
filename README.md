@@ -1,4 +1,4 @@
-# Conductor
+# Conductor Suite
 
 **Offline AI video-game maker** with a runnable appliance and an auditable
 provenance system. Everything is a graph.
